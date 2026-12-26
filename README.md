@@ -6,8 +6,9 @@ Technologist in the UK with ~20 years in financial services, from Risk IT archit
 - 🏠 Automating my home with Raspberry Pi
 - 🖥️ Self-hosting apps on my home server (Ubuntu, Docker, Ollama)
 - 🌱 Physical computing, including a seed germination device built from salvaged parts and a Pi Pico
-- 🎮 A Python package for “game feel” effects
-
+- 🏋️ Gosu Gym, a workout logger for weights, reps and sets (React, FastAPI, SQLite)
+- 🕹️ Gosu’s Arcade Academy, a gamified AI learning platform for English, Maths and Science
+=
 ### 🧰 Tech I use
 Python · FastAPI · React · TypeScript · Docker · LangChain · LangGraph
 
