@@ -1,10 +1,17 @@
-- 👋 Hi, I’m @kirankumargosu
-- 👀 I’m interested in physical computing
-- 🌱 I’m currently exploring in automating my home using Raspberry Pi
-- 💞️ I’m looking to collaborate on App Development on Python
-- 📫 You can reach me at kirankumar (dot) gosu (at) gmail (dot) com
+# 👋 Hi, I’m Kiran (@kirankumargosu)
 
-<!---
-kirankumargosu/kirankumargosu is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Technologist in the UK with ~20 years in financial services, from market risk architecture to agentic AI. I like building things end to end, from a microcontroller to a web app.
+
+### 🔧 What I’m working on
+- 🏠 Automating my home with Raspberry Pi
+- 🖥️ Self-hosting apps on my home server (Ubuntu, Docker, Ollama)
+- 🌱 Physical computing, including a seed germination device built from salvaged parts and a Pi Pico
+- 🎮 A Python package for “game feel” effects
+
+### 🧰 Tech I use
+Python · FastAPI · React · TypeScript · Docker · LangChain · LangGraph
+
+### 🤝 Let’s collaborate
+I’m keen to team up on Python app development, especially AI and hardware projects.
+
+📫 kirankumar (dot) gosu (at) gmail (dot) com
