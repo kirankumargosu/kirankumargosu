@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Kiran (@kirankumargosu)
 
-Technologist in the UK with ~20 years in financial services, from market risk architecture to agentic AI. I like building things end to end, from a microcontroller to a web app.
+Technologist in the UK with ~20 years in financial services, from Risk IT architecture to agentic AI. I like building things end to end, from a microcontroller to a agentic AI solutions.
 
 ### 🔧 What I’m working on
 - 🏠 Automating my home with Raspberry Pi
